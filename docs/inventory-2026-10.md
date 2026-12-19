@@ -60,3 +60,15 @@
 - `lua_emeded_c`、`expat_sample`、`task_fw`（2015）、`webcam-viewer`（2017）— 学習用のサンプル。
   Archive すると「保守していない」ことがはっきりする。削除や非公開化までは不要
 - `myip`、`myip.nvim`（2022）— 同上。Archive の候補
+
+## 追記（2026-12-19）
+
+上の表と提案は 2026-10-25 時点の記録として、そのまま残す。
+
+次の 7 件は Archive 済みだったが、2026-12-19 に GitHub から削除した。
+
+- `lua_emeded_c`、`expat_sample`、`task_fw`、`webcam-viewer`
+- `rest-testify`
+- `myip`、`myip.nvim`
+
+削除前の直近 14 日間の閲覧は 7 件とも 0。スター、フォーク、Release も無かった。
